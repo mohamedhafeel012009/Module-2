@@ -29,6 +29,7 @@ Enter second number: 3
 
 Modulo: 1
 
+<img width="295" height="192" alt="Screenshot 2026-12-19 193710" src="https://github.com/user-attachments/assets/b87599ff-6ba7-4bd1-828d-098738451f13" />
 
 ## Result
 Thus, the Python program to calculate the modulo of two numbers using a user-defined function was executed successfully.
