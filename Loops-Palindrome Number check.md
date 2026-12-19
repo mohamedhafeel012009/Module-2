@@ -43,5 +43,9 @@ Palindrome
 Enter a number: 123
 
 Not a Palindrome
+
+
+<img width="297" height="177" alt="Screenshot 2026-12-19 193836" src="https://github.com/user-attachments/assets/8741ec74-8942-428c-81a3-29178455981d" />
+
 ## Result
 Thus, the Python program to check whether a given number is a palindrome using a while loop was executed successfully.
