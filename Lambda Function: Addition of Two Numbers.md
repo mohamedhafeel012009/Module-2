@@ -23,5 +23,8 @@ Enter first number: 10
 Enter second number: 20
 
 Sum: 30
+
+<img width="317" height="186" alt="Screenshot 2026-12-19 193742" src="https://github.com/user-attachments/assets/104bd8bb-d6c5-4cae-8aa3-59405b227fc4" />
+
 ## Result
 Thus, the Python program to find the sum of two numbers using a lambda function was executed successfully.
